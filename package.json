@@ -1,0 +1,50 @@
+{
+  "name": "@gugugugun/pi-tool",
+  "version": "0.9.0",
+  "description": "GuGuGuGun-tool for Pi，合并中文 Todo 与 subagent 委派能力，并支持按配置开关启停。",
+  "author": "GuGuGuGun",
+  "type": "module",
+  "main": "index.ts",
+  "types": "index.ts",
+  "files": [
+    "index.ts",
+    "src",
+    "agents",
+    "prompts",
+    "README.md",
+    "docs"
+  ],
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "todo",
+    "subagent",
+    "agent-orchestrator",
+    "gugugugun-tool"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-agent-core": "*",
+    "@mariozechner/pi-ai": "*",
+    "@mariozechner/pi-coding-agent": "*",
+    "@mariozechner/pi-tui": "*",
+    "typebox": "*"
+  },
+  "devDependencies": {
+    "@mariozechner/pi-agent-core": "latest",
+    "@mariozechner/pi-ai": "latest",
+    "@mariozechner/pi-coding-agent": "latest",
+    "@mariozechner/pi-tui": "latest",
+    "typebox": "latest",
+    "typescript": "latest",
+    "vitest": "latest"
+  }
+}
